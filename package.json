@@ -1,0 +1,23 @@
+{
+  "name": "qe-bootcamp-boopathi",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cucumber BDD + Playwright UI automation for https://www.demoblaze.com/",
+  "scripts": {
+    "test": "cucumber-js",
+    "bdd": "cucumber-js",
+    "bdd:headed": "cross-env HEADED=true cucumber-js",
+    "bdd:smoke": "cucumber-js --tags @smoke",
+    "bdd:qa": "cross-env ENV=qa cucumber-js",
+    "bdd:stage": "cross-env ENV=stage cucumber-js",
+    "bdd:prod": "cross-env ENV=prod cucumber-js"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^13.3.0",
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "cross-env": "^10.1.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}

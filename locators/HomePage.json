@@ -1,0 +1,5 @@
+{
+  "categoriesPanel": ".list-group",
+  "categoriesHeader": "#cat",
+  "categoryLinks": "a[onclick^=\"byCat\"]"
+}
