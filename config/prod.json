@@ -1,0 +1,13 @@
+{
+  "baseUrl": "https://www.demoblaze.com",
+  "browser": "chromium",
+  "headless": true,
+  "video": "retain-on-failure",
+  "retries": 2,
+  "timeouts": {
+    "step": 60000,
+    "navigation": 30000,
+    "action": 10000,
+    "expect": 10000
+  }
+}

@@ -1,0 +1,62 @@
+name: Smoke tests
+
+on:
+  # Every merge (push) to main.
+  push:
+    branches: [main]
+  # Manual run from the Actions tab, with a choice of environment and browser.
+  workflow_dispatch:
+    inputs:
+      env:
+        description: Environment (config/<env>.json)
+        type: choice
+        options: [qa, stage, prod]
+        default: qa
+      browser:
+        description: Browser
+        type: choice
+        options: [chromium, firefox, webkit, chrome, msedge]
+        default: chromium
+
+# A newer run on the same branch cancels the one still in progress.
+concurrency:
+  group: smoke-tests-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      # Read by utils/config.ts. A push to main runs against qa on chromium.
+      ENV: ${{ inputs.env || 'qa' }}
+      BROWSER: ${{ inputs.browser || 'chromium' }}
+
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Install browser
+        run: npx playwright install --with-deps ${{ env.BROWSER }}
+
+      - name: Run @smoke scenarios
+        run: npx cucumber-js --tags @smoke
+
+      - name: Upload Cucumber report
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v5
+        with:
+          name: cucumber-report-${{ env.ENV }}-${{ env.BROWSER }}
+          path: reports/
+          retention-days: 14
+          if-no-files-found: ignore
