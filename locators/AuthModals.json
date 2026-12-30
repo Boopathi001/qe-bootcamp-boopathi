@@ -1,0 +1,10 @@
+{
+  "signUpModal": "#signInModal",
+  "signUpUsername": "#sign-username",
+  "signUpPassword": "#sign-password",
+  "signUpSubmit": "#signInModal button:has-text(\"Sign up\")",
+  "logInModal": "#logInModal",
+  "logInUsername": "#loginusername",
+  "logInPassword": "#loginpassword",
+  "logInSubmit": "#logInModal button:has-text(\"Log in\")"
+}

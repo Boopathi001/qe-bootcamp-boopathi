@@ -1,0 +1,13 @@
+{
+  "menu": "#navbarExample",
+  "menuItems": "#navbarExample .nav-link:visible",
+  "logo": "#nava",
+  "home": "#navbarExample a.nav-link[href=\"index.html\"]",
+  "contact": "#navbarExample a[data-target=\"#exampleModal\"]",
+  "aboutUs": "#navbarExample a[data-target=\"#videoModal\"]",
+  "cart": "#cartur",
+  "logIn": "#login2",
+  "logOut": "#logout2",
+  "welcome": "#nameofuser",
+  "signUp": "#signin2"
+}

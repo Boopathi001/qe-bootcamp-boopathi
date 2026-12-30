@@ -10,9 +10,13 @@
     "bdd:smoke": "cucumber-js --tags @smoke",
     "bdd:qa": "cross-env ENV=qa cucumber-js",
     "bdd:stage": "cross-env ENV=stage cucumber-js",
-    "bdd:prod": "cross-env ENV=prod cucumber-js"
+    "bdd:prod": "cross-env ENV=prod cucumber-js",
+    "bdd:regression": "npm run bdd:parallel && npm run bdd:serial",
+    "bdd:parallel": "cucumber-js --tags \"not @serial and not @manual\" --parallel 4",
+    "bdd:serial": "cucumber-js --tags \"@serial\""
   },
   "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
     "@cucumber/cucumber": "^13.3.0",
     "@playwright/test": "^1.66.1",
     "@types/node": "^26.6.12",

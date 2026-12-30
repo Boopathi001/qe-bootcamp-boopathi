@@ -24,7 +24,7 @@ BeforeAll(async () => {
 
 Before(async function (this: CustomWorld, { pickle }) {
   attempts.set(pickle.id, (attempts.get(pickle.id) ?? 0) + 1);
-  await this.init(browser, pickle.uri, pickle.name);
+  await this.init(browser, pickle.uri, pickle.name, pickle.tags.map((t) => t.name));
 });
 
 After(async function (this: CustomWorld, { pickle, result }) {
@@ -34,6 +34,8 @@ After(async function (this: CustomWorld, { pickle, result }) {
     const screenshot = await this.page.screenshot({ fullPage: true });
     this.attach(screenshot, 'image/png');
   }
+
+  for (const extra of this.extraContexts) await extra.close().catch(() => undefined);
 
   const video = this.page?.video();
   // The video file is complete only once the context is closed.
