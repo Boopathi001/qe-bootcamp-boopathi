@@ -1,0 +1,7 @@
+{
+  "name": "#tbodyid h2.name",
+  "price": "#tbodyid h3.price-container",
+  "description": "#more-information",
+  "image": "#imgp img",
+  "addToCart": "#tbodyid a.btn-success"
+}

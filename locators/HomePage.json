@@ -1,5 +1,20 @@
 {
   "categoriesPanel": ".list-group",
   "categoriesHeader": "#cat",
-  "categoryLinks": "a[onclick^=\"byCat\"]"
+  "categoryLinks": "a[onclick^=\"byCat\"]",
+  "topMenu": "#navbarExample",
+  "logo": "#nava",
+  "carousel": "#carouselExampleIndicators",
+  "carouselSlides": "#carouselExampleIndicators .carousel-item",
+  "carouselIndicators": "#carouselExampleIndicators .carousel-indicators li",
+  "carouselNext": "#carouselExampleIndicators .carousel-control-next",
+  "carouselPrev": "#carouselExampleIndicators .carousel-control-prev",
+  "productGrid": "#tbodyid",
+  "productCards": "#tbodyid .card",
+  "cardImage": "img.card-img-top",
+  "cardName": ".card-title a",
+  "cardPrice": "h5",
+  "cardDescription": ".card-text",
+  "next": "#next2",
+  "previous": "#prev2"
 }

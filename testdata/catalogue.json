@@ -1,0 +1,20 @@
+{
+  "_source": "Launch catalogue, PRD section 8. Prices in US dollars.",
+  "products": [
+    { "id": 1, "name": "Samsung galaxy s6", "category": "Phones", "price": 360 },
+    { "id": 2, "name": "Nokia lumia 1520", "category": "Phones", "price": 820 },
+    { "id": 3, "name": "Nexus 6", "category": "Phones", "price": 650 },
+    { "id": 4, "name": "Samsung galaxy s7", "category": "Phones", "price": 800 },
+    { "id": 5, "name": "Iphone 6 32gb", "category": "Phones", "price": 790 },
+    { "id": 6, "name": "Sony xperia z5", "category": "Phones", "price": 320 },
+    { "id": 7, "name": "HTC One M9", "category": "Phones", "price": 700 },
+    { "id": 8, "name": "Sony vaio i5", "category": "Laptops", "price": 790 },
+    { "id": 9, "name": "Sony vaio i7", "category": "Laptops", "price": 790 },
+    { "id": 10, "name": "Apple monitor 24", "category": "Monitors", "price": 400 },
+    { "id": 11, "name": "MacBook air", "category": "Laptops", "price": 700 },
+    { "id": 12, "name": "Dell i7 8gb", "category": "Laptops", "price": 700 },
+    { "id": 13, "name": "2017 Dell 15.6 Inch", "category": "Laptops", "price": 700 },
+    { "id": 14, "name": "ASUS Full HD", "category": "Monitors", "price": 230 },
+    { "id": 15, "name": "MacBook Pro", "category": "Laptops", "price": 1100 }
+  ]
+}

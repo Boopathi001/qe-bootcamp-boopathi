@@ -8,7 +8,8 @@ import { chromium, firefox, webkit, type BrowserType, type LaunchOptions } from 
  * Select the environment with ENV=qa|stage|prod (default: qa). These
  * environment variables override single values from the file:
  *   BASE_URL  - application URL
- *   BROWSER   - chromium | firefox | webkit | chrome | msedge
+ *   API_URL   - store API URL, used by steps to set up users and carts
+ *   BROWSER  - chromium | firefox | webkit | chrome | msedge
  *   HEADED    - "true" to show the browser
  *   VIDEO     - off | on | retain-on-failure
  *   RETRIES   - how many times to retry a failed scenario (0 = no retries)
@@ -16,6 +17,8 @@ import { chromium, firefox, webkit, type BrowserType, type LaunchOptions } from 
 export interface FrameworkConfig {
   env: string;
   baseUrl: string;
+  /** Store API, used by steps to set up users and carts quickly. */
+  apiUrl: string;
   browser: BrowserName;
   headless: boolean;
   /** Video recording: never, always, or kept only for failed tests. */
@@ -61,6 +64,7 @@ function loadConfig(): FrameworkConfig {
     ...fromFile,
     env,
     baseUrl: process.env.BASE_URL ?? fromFile.baseUrl,
+    apiUrl: process.env.API_URL ?? fromFile.apiUrl,
     browser: (process.env.BROWSER?.trim().toLowerCase() ?? fromFile.browser) as BrowserName,
     headless: process.env.HEADED === 'true' ? false : fromFile.headless,
     retries: process.env.RETRIES !== undefined ? Number(process.env.RETRIES) : (fromFile.retries ?? 0),

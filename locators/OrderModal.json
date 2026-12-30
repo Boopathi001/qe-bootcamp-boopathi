@@ -1,0 +1,17 @@
+{
+  "modal": "#orderModal",
+  "total": "#totalm",
+  "name": "#name",
+  "country": "#country",
+  "city": "#city",
+  "card": "#card",
+  "month": "#month",
+  "year": "#year",
+  "errors": "#orderModal #errors",
+  "purchase": "#orderModal button:has-text(\"Purchase\")",
+  "close": "#orderModal .modal-footer button:has-text(\"Close\")",
+  "confirmation": ".sweet-alert",
+  "confirmationTitle": ".sweet-alert h2",
+  "confirmationText": ".sweet-alert p.lead",
+  "confirmationOk": ".sweet-alert button.confirm"
+}

@@ -1,0 +1,7 @@
+{
+  "productsHeading": "h2:has-text(\"Products\")",
+  "totalHeading": "h2:has-text(\"Total\")",
+  "rows": "#tbodyid tr",
+  "total": "#totalp",
+  "placeOrder": "button[data-target=\"#orderModal\"]"
+}

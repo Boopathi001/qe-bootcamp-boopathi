@@ -1,0 +1,21 @@
+{
+  "contactModal": "#exampleModal",
+  "contactTitle": "#exampleModalLabel",
+  "contactEmail": "#recipient-email",
+  "contactName": "#recipient-name",
+  "contactMessage": "#message-text",
+  "contactSend": "#exampleModal button:has-text(\"Send message\")",
+  "aboutModal": "#videoModal",
+  "aboutClose": "#videoModal .modal-footer button:has-text(\"Close\")",
+  "video": "#videoModal video",
+  "videoPlayer": "#example-video",
+  "bigPlay": "#videoModal .vjs-big-play-button",
+  "playControl": "#videoModal .vjs-play-control",
+  "muteControl": "#videoModal .vjs-mute-control",
+  "volumeBar": "#videoModal .vjs-volume-bar",
+  "progressBar": "#videoModal .vjs-progress-holder",
+  "pipControl": "#videoModal .vjs-picture-in-picture-control",
+  "fullscreenControl": "#videoModal .vjs-fullscreen-control",
+  "footer": "#footc",
+  "copyright": "footer p"
+}
